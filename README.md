@@ -1,9 +1,9 @@
-# prolin_icc_demo
+# icc-test-prolin
 
 ## Estrutura de arquivos
 
 ```
-prolin_icc_demo/
+icc-test-prolin/
     README.md                Este documento
 
     src/
